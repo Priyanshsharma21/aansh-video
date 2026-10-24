@@ -7,6 +7,73 @@ and rendered to MP4 with [HyperFrames](https://hyperframes.heygen.com).
 
 ![demo](docs/demo.jpg)
 
+## 46 more video skills (`skills/`)
+
+Every skill from [aanshai.vercel.app/skills](https://aanshai.vercel.app/skills) is here as a ready `SKILL.md`:
+anime episodes, Madhubani stories, lyric videos, podcast explainers, reel edits, motion effects and looks.
+
+**Install all of them** (Claude Code picks up every folder in `~/.claude/skills`):
+```bash
+git clone https://github.com/Priyanshsharma21/aansh-video.git
+cp -r aansh-video/skills/* ~/.claude/skills/
+```
+Or install just one, for example: `cp -r aansh-video/skills/madhubani-kahani ~/.claude/skills/`.
+To keep them inside one project instead, copy them into that project's `.claude/skills/` folder.
+
+**Use one:** start `claude`, type `/` and the skill name, and attach or name your file:
+```
+/madhubani-kahani make a video from kahani.mp3
+```
+
+| Group | Skill | What it makes | You give |
+|---|---|---|---|
+| Animated videos | [`/anime-reel`](skills/anime-reel/SKILL.md) | Anime reel | a script and the voice MP3s for each line |
+| Animated videos | [`/madhubani-kahani`](skills/madhubani-kahani/SKILL.md) | Madhubani kahani | a Hindi story voiceover MP3 |
+| Animated videos | [`/katha-video`](skills/katha-video/SKILL.md) | Katha video | a 60–90 second pravachan MP3 |
+| Animated videos | [`/lyric-video`](skills/lyric-video/SKILL.md) | Crayon lyric video | a song MP3 and its lyrics, one sung line per row |
+| Animated videos | [`/watercolor-map`](skills/watercolor-map/SKILL.md) | Watercolor map journey | two places, like “Bengaluru → California” |
+| Animated videos | [`/news-report`](skills/news-report/SKILL.md) | Tech news report | a news topic or 2–3 article links |
+| Animated videos | [`/talking-head-edit`](skills/talking-head-edit/SKILL.md) | Talking-head edit | a 9:16 talking-head clip |
+| Animated videos | [`/podcast-explainer`](skills/podcast-explainer/SKILL.md) | Podcast explainer | a 45–90 second podcast clip (MP3) |
+| Animated videos | [`/hindi-lyric-video`](skills/hindi-lyric-video/SKILL.md) | Hindi lyric video | a Hindi song MP3 and its lyrics in Devanagari, one line per row |
+| Animated videos | [`/pusho-reel`](skills/pusho-reel/SKILL.md) | Pusho reel | a Puneet Superstar audio clip (MP3) |
+| Animated videos | [`/titan-anime`](skills/titan-anime/SKILL.md) | Titan anime episode | a script and the voice MP3s for each line |
+| Animated videos | [`/personal-explainer`](skills/personal-explainer/SKILL.md) | Personal explainer | your voiceover MP3, the topic, and any source links |
+| Animated videos | [`/sketch-music-video`](skills/sketch-music-video/SKILL.md) | Sketch music video | a song MP3 and its lyrics, one sung line per row |
+| Animated videos | [`/kinetic-lyrics`](skills/kinetic-lyrics/SKILL.md) | Kinetic lyrics | a song MP3 and its lyrics |
+| Animated videos | [`/latent-reel`](skills/latent-reel/SKILL.md) | Latent-style roast reel | a show clip (MP3) with the guest and host talking |
+| Animated videos | [`/comic-reel`](skills/comic-reel/SKILL.md) | Comic book reel | the scene's dialogue audio (MP3) |
+| Animated videos | [`/sketch-to-motion`](skills/sketch-to-motion/SKILL.md) | Sketch to motion graphic | 8–10 photos of your sketches, plus your product photos and stock clips |
+| Animated videos | [`/blueprint-explainer`](skills/blueprint-explainer/SKILL.md) | Blueprint explainer | a long voiceover MP3 (3–10 minutes) and the facts or numbers it covers |
+| Reel formats | [`/personal-short-form-reels`](skills/personal-short-form-reels/SKILL.md) | Personal short-form reel | a 9:16 talking-head clip |
+| Reel formats | [`/personal-broll-library`](skills/personal-broll-library/SKILL.md) | Personal B-roll library | a folder of my B-roll clips |
+| Reel formats | [`/depth-ui-reel`](skills/depth-ui-reel/SKILL.md) | Depth UI reel | a 9:16 talking-head clip |
+| Reel formats | [`/youtube-clips`](skills/youtube-clips/SKILL.md) | YouTube clips | a long 16:9 video or a YouTube link |
+| Reel formats | [`/educational-youtube-editor`](skills/educational-youtube-editor/SKILL.md) | Educational YouTube editor | a long 16:9 lesson recording |
+| Reel formats | [`/ranking-format`](skills/ranking-format/SKILL.md) | Ranking / tier list | a 9:16 talking-head clip |
+| Reel formats | [`/business-short-form-reels`](skills/business-short-form-reels/SKILL.md) | Business short-form reel | a 9:16 talking-head clip |
+| Motion effects | [`/match-cut`](skills/match-cut/SKILL.md) | Match cut | a 9:16 talking-head clip |
+| Motion effects | [`/shutter-stack`](skills/shutter-stack/SKILL.md) | Shutter stack | a 9:16 talking-head clip |
+| Motion effects | [`/led-matrix-text`](skills/led-matrix-text/SKILL.md) | LED matrix text | a 9:16 talking-head clip |
+| Motion effects | [`/glass-stat-card`](skills/glass-stat-card/SKILL.md) | Glass stat card | a 9:16 talking-head clip |
+| Motion effects | [`/particle-chart`](skills/particle-chart/SKILL.md) | Particle chart | a 9:16 talking-head clip |
+| Motion effects | [`/particle-text`](skills/particle-text/SKILL.md) | Particle text | a 9:16 talking-head clip |
+| Motion effects | [`/price-tag-zoom`](skills/price-tag-zoom/SKILL.md) | Price-tag zoom | a 9:16 talking-head clip |
+| Edit styles | [`/podcast-reel-edit`](skills/podcast-reel-edit/SKILL.md) | Podcast reel edit | a 9:16 talking-head clip |
+| Edit styles | [`/dark-red-timeline-motion-graphics`](skills/dark-red-timeline-motion-graphics/SKILL.md) | Dark red timeline | a 9:16 talking-head clip |
+| Edit styles | [`/instagram-ui-hinglish`](skills/instagram-ui-hinglish/SKILL.md) | Instagram UI (Hinglish) | a 9:16 talking-head clip |
+| Edit styles | [`/hindi-pastel-reel-edit`](skills/hindi-pastel-reel-edit/SKILL.md) | Hindi pastel reel | a 9:16 talking-head clip |
+| Edit styles | [`/kinetic-talking-head-edit`](skills/kinetic-talking-head-edit/SKILL.md) | Kinetic talking head | a 9:16 talking-head clip |
+| Edit styles | [`/red-kinetic-collage-edit`](skills/red-kinetic-collage-edit/SKILL.md) | Red kinetic collage | a 9:16 talking-head clip |
+| Edit styles | [`/iphone-style-by-aansh`](skills/iphone-style-by-aansh/SKILL.md) | iPhone style | a 9:16 talking-head clip |
+| Looks | [`/rgb-glitch-live`](skills/rgb-glitch-live/SKILL.md) | RGB glitch live | a 9:16 talking-head clip |
+| Looks | [`/magazine-cover`](skills/magazine-cover/SKILL.md) | Magazine cover | a 9:16 talking-head clip |
+| Looks | [`/comic-halftone`](skills/comic-halftone/SKILL.md) | Comic halftone | a 9:16 talking-head clip |
+| Looks | [`/breaking-news`](skills/breaking-news/SKILL.md) | Breaking news | a 9:16 talking-head clip |
+| Looks | [`/neon-outline`](skills/neon-outline/SKILL.md) | Neon outline | a 9:16 talking-head clip |
+| Looks | [`/cinema-scope`](skills/cinema-scope/SKILL.md) | Cinema scope | a 9:16 talking-head clip |
+| Looks | [`/triptych-timecode`](skills/triptych-timecode/SKILL.md) | Triptych timecode | three clips |
+
 ## Quick start (Mac)
 
 ### 1. Install the tools (one time)
@@ -78,6 +145,7 @@ The skill itself works anywhere Claude Code runs. Install the same tools another
 | Path | What |
 |---|---|
 | `aansh-video/SKILL.md` | The workflow Claude follows |
+| `skills/<name>/SKILL.md` | The 46 video skills from aanshai.vercel.app/skills |
 | `aansh-video/template/` | Starter project: `engine.js` (helpers, simple host, captions, shot runner) + demo `scenes.js` |
 | `aansh-video/tools/transcribe.sh` | Audio → word-level whisper JSON |
 | `aansh-video/tools/align.py` | Aligns your exact script to whisper timings |
